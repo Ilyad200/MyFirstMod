@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "cookingtime": 200,
+  "experience": 2,
+  "group": "firsttry",
+  "ingredient": {
+    "item": "firsttry:first_ore"
+  },
+  "result": {
+    "item": "firsttry:first_item"
+  }
+}

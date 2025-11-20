@@ -1,0 +1,7 @@
+Java Launcher: C:\Проги\Mincraft mods\JDK\JDK-17\bin\java.exe
+Arguments: '--inJar, D:\Иля\Mincraft mods\JDK\JDK-17\caches\forge_gradle\minecraft_user_repo\net\minecraftforge\forge\1.20.1-47.4.2\forge-1.20.1-47.4.2-injected.jar, --outJar, D:\Иля\Mincraft mods\JDK\JDK-17\caches\forge_gradle\minecraft_user_repo\net\minecraftforge\forge\1.20.1-47.4.2_mapped_official_1.20.1\forge-1.20.1-47.4.2_mapped_official_1.20.1.jar, --logFile, accesstransform.log, --atFile, C:\Проги\Mincraft mods\MyMods\FirstTry\build\_atJar_4\parent_at.cfg'
+Classpath:
+ - D:\Иля\Mincraft mods\JDK\JDK-17\caches\forge_gradle\maven_downloader\net\minecraftforge\accesstransformers\8.2.1\accesstransformers-8.2.1-fatjar.jar
+Working directory: C:\Проги\Mincraft mods\MyMods\FirstTry\build\_atJar_4
+Main class: net.minecraftforge.accesstransformer.TransformerProcessor
+====================================
