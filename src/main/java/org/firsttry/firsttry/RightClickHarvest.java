@@ -2,6 +2,7 @@ package org.firsttry.firsttry;
 
 import net.minecraft.core.BlockPos;
 import net.minecraft.server.level.ServerLevel;
+import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.sounds.SoundEvents;
 import net.minecraft.sounds.SoundSource;
 import net.minecraft.world.InteractionHand;
@@ -34,9 +35,18 @@ public class RightClickHarvest {
 
             event.setCanceled(true);
 
+            InteractionHand hand = event.getHand();
+
+            if (player instanceof ServerPlayer serverPlayer) {
+                // Используем метод swing для серверного игрока
+                serverPlayer.swing(hand, true); // true = отправляет пакет клиенту
+            }
+            else {
+                player.swing(hand);
+            }
             // Только на серверной стороне
             if (!level.isClientSide()) {
-                harvestCrop(level, pos, state, player, event.getHand());
+                harvestCrop(level, pos, state, player, hand);
             }
         }
     }
@@ -85,7 +95,7 @@ public class RightClickHarvest {
         level.playSound(
                 null,
                 pos,
-                SoundEvents.AMETHYST_BLOCK_BREAK,
+                SoundEvents.CROP_BREAK,
                 SoundSource.BLOCKS,
                 1.0F,
                 1.0F
