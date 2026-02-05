@@ -233,6 +233,17 @@ public class CurvedButton extends AbstractButton {
         // Уровень
         String levelText = "Ур. " + (int)currentLevel;
         guiGraphics.drawString(font, levelText, textX - font.width(levelText) / 2, textY + 2, 0xFFFF00);
+
+        // Уровень
+        guiGraphics.pose().pushPose();
+        guiGraphics.pose().translate(textX - 8, textY - 28, 0);
+        guiGraphics.pose().scale(1,1,1);
+        guiGraphics.renderItem(
+                SkillsData.SkillsList[segmentIndex].GetIcon(),
+                0,
+                0);
+        guiGraphics.pose().popPose();
+
     }
 
     private int getSegmentColor() {
