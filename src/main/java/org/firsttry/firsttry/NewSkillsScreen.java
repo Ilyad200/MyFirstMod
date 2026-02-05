@@ -94,10 +94,10 @@ public class NewSkillsScreen extends Screen {
 
         // Определяем навыки в зависимости от количества сегментов
         List<CircularSegmentData> segments = new ArrayList<CircularSegmentData>();
-        segments.add(new CircularSegmentData(0, "⛏️ Добыча", () -> {return null;}));
-        segments.add(new CircularSegmentData(1, "⛏️ Лесорубство", () -> {return null;}));
-        segments.add(new CircularSegmentData(2, "⛏️ Копание", () -> {return null;}));
-        segments.add(new CircularSegmentData(3, "⛏️ Фермерство", () -> {return null;}));
+        segments.add(new CircularSegmentData(0, "Добыча", () -> {return null;}));
+        segments.add(new CircularSegmentData(1, "Лесорубство", () -> {return null;}));
+        segments.add(new CircularSegmentData(2, "Копание", () -> {return null;}));
+        segments.add(new CircularSegmentData(3, "Фермерство", () -> {return null;}));
 
         // Создаем изогнутые кнопки
         for (int i = 0; i < segmentCount; i++) {
